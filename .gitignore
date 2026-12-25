@@ -1,7 +1,33 @@
+# Кэш Python
 __pycache__/
 *.py[cod]
+
+# Виртуальное окружение
 .venv/
 venv/
 .env
+
+# Сохранения и настройки игры
+arcade_save.json
+arcade_settings.json
+settings.json
+*.bak
+*.log
+
+# Файлы редакторов
 .idea/
 .vscode/
+
+# Временные файлы
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Сборка и тестирование
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Авторские портреты
+assets/portraits/
