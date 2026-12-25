@@ -1,0 +1,42 @@
+AINCRAD — Arcade Alpha 0.6
+
+ПИКСЕЛЬНАЯ ГРАФИКА
+Ninja Adventure Asset Pack — Pixel-Boy & AAA
+https://pixel-boy.itch.io/ninja-adventure-asset-pack
+Лицензия CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Выбраны отдельные оригинальные PNG: тайлы, персонажи, монстры, боссы,
+ресурсы, экипировка, сундуки и иконки. Дополнительные спрайты и
+иконки взяты из того же набора. GUI рисуется кодом.
+Кадры спрайт-листов читаются в игре и отображаются без сглаживания.
+Карты, имена персонажей, интерфейс и игровая логика оригинальны.
+Кадры и персонажи из Sword Art Online не используются.
+ПОРТРЕТЫ ГЕРОЕВ И NPC
+Kuroshiroya (くろしろや), авторские фэнтези-иллюстрации.
+https://www.kuroshiroya.com/
+Условия: https://www.kuroshiroya.com/p/blog-page_6.html
+Бесплатное использование в коммерческих/некоммерческих проектах;
+не распространять и не продавать отдельно как графические материалы.
+Мечник: https://www.kuroshiroya.com/2020/02/02.html
+Страж: https://www.kuroshiroya.com/2020/06/warrior02.html
+Дуэлянт: https://www.kuroshiroya.com/2020/09/thief02.html
+Кай: https://www.kuroshiroya.com/2020/06/monk02.html
+Мира: https://www.kuroshiroya.com/2023/10/villager1.html
+Орн: https://www.kuroshiroya.com/2023/11/villager2.html
+Путник: https://www.kuroshiroya.com/2024/02/priest.html
+PNG загружены с сайта автора, без перерисовки и улучшения нейросетью;
+кадрирование в интерфейсе выполняется один раз при загрузке текстуры.
+Архитектурные переходы и эффекты навыков рисуются кодом и кэшируются.
+
+ЗВУК
+Использованы оригинальная фоновая композиция и эффекты проекта
+Alpha 0.15.1, созданные ранее с OpenAI Sound. Новая оригинальная
+боевая тема arena.ogg создана для Alpha 0.4 с OpenAI Sound.
+Не музыка из аниме.
+
+ШРИФТЫ
+Inter — Rasmus Andersson; Cormorant Garamond — Christian Thalmann.
+SIL Open Font License 1.1. Тексты лицензий в assets/fonts.
+
+ДВИЖОК
+Arcade 3.3.3 (Python), https://api.arcade.academy/
+Библиотеки устанавливаются по requirements.txt.
